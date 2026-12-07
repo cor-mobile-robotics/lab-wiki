@@ -25,8 +25,6 @@ The even and odd shelves of the closet are charged alternately for 8 hours.
 Keep space between batteries for air flow.
 
 ## Instructions Drones
-
-- Keep nets closed when flying a drone
-- Wear safety glasses when entering the fly zone
+Check the [drone safety instructions](drone_safety.md) before flying a drone.
 
 ## Instructions Mobile vehicles
